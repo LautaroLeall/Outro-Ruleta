@@ -1,0 +1,7 @@
+# OUTRO Ruleta — robots.txt
+User-agent: *
+Allow: /
+Allow: /og-image.png
+Allow: /manifest.json
+
+Sitemap: https://outro-ruleta.vercel.app/sitemap.xml
