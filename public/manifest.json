@@ -1,0 +1,36 @@
+{
+  "name": "OUTRO · Ruleta New Year's Eve 31.12",
+  "short_name": "OUTRO 31.12",
+  "description": "Girá el reloj de las 12 y participá por entradas free, pulseras VIP y descuentos para OUTRO · New Year's Eve en La Cañada, Yerba Buena, Tucumán.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07090F",
+  "theme_color": "#07090F",
+  "lang": "es-AR",
+  "categories": [
+    "entertainment",
+    "events"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/logos/outro.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
